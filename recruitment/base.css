@@ -1,0 +1,253 @@
+:root {
+  --maroon: #861f41;
+  --maroon-dark: #5f112d;
+  --burnt-orange: #e87722;
+  --impact-orange: #c64600;
+  --hokie-stone: #75787b;
+  --charcoal: #303235;
+  --muted: #57595c;
+  --paper: #fbfaf8;
+  --white: #ffffff;
+  --pale-maroon: #f3e8ed;
+  --pale-orange: #f9ece4;
+  --line: #d7d4d2;
+  --display-font: Georgia, "Times New Roman", serif;
+  --body-font: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #e7e7e7;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--charcoal);
+  font-family: var(--body-font);
+  -webkit-font-smoothing: antialiased;
+}
+
+.screen-note {
+  width: min(92vw, 54rem);
+  margin: 1rem auto;
+  padding: 0.8rem 1rem;
+  border-left: 0.35rem solid var(--burnt-orange);
+  border-radius: 0.65rem;
+  background: var(--white);
+  box-shadow: 0 0.35rem 1.5rem rgb(95 17 45 / 12%);
+  color: var(--muted);
+  font: 0.9rem/1.45 var(--body-font);
+}
+
+.screen-note strong {
+  color: var(--maroon);
+}
+
+.print-sheet {
+  position: relative;
+  overflow: hidden;
+  margin: 1.25rem auto 2.5rem;
+  background: var(--paper);
+  box-shadow: 0 1.1rem 3.5rem rgb(95 17 45 / 20%);
+}
+
+.top-rule {
+  display: grid;
+  grid-template-columns: 72% 28%;
+  height: 0.18in;
+}
+
+.top-rule::before,
+.top-rule::after {
+  content: "";
+}
+
+.top-rule::before {
+  background: var(--maroon);
+}
+
+.top-rule::after {
+  background: var(--burnt-orange);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--maroon-dark);
+  font-family: var(--display-font);
+}
+
+.kicker,
+.eyebrow,
+.micro-label {
+  color: var(--maroon);
+  font-weight: 700;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+}
+
+.campaign-line {
+  color: var(--maroon);
+  font-weight: 700;
+}
+
+.code-visual {
+  position: relative;
+  overflow: hidden;
+  background: var(--maroon-dark);
+  color: var(--white);
+}
+
+.code-visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(rgb(255 255 255 / 7%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 7%) 1px, transparent 1px);
+  background-size: 0.34in 0.34in;
+}
+
+.code-visual svg {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.editorial-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.editorial-list li {
+  position: relative;
+  border-top: 1px solid var(--line);
+}
+
+.editorial-list li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.editorial-list strong,
+.editorial-list span {
+  display: block;
+}
+
+.editorial-list strong {
+  color: var(--maroon-dark);
+}
+
+.editorial-list span {
+  color: var(--muted);
+}
+
+.detail-rule {
+  border-left: 0.08in solid var(--burnt-orange);
+}
+
+.detail-pair .micro-label,
+.detail-pair .detail-value {
+  display: block;
+}
+
+.detail-pair .detail-value {
+  color: var(--maroon-dark);
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.tag {
+  display: inline-block;
+  border-radius: 999px;
+  background: var(--pale-maroon);
+  color: var(--maroon);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.tag:nth-child(even) {
+  background: var(--pale-orange);
+  color: var(--impact-orange);
+}
+
+.sheet-footer {
+  position: absolute;
+  inset: auto 0 0;
+  background: var(--maroon);
+  color: var(--white);
+}
+
+.sheet-footer h2,
+.sheet-footer h3 {
+  color: var(--white);
+}
+
+.sheet-footer .secondary {
+  color: #f5e9ed;
+}
+
+.sheet-footer .action {
+  color: var(--white);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.qr-placeholder {
+  display: grid;
+  place-items: center;
+  border: 0.025in solid var(--burnt-orange);
+  border-radius: 0.1in;
+  background:
+    linear-gradient(90deg, var(--white) 50%, transparent 50%) 0 0 / 0.12in 0.12in,
+    linear-gradient(var(--white) 50%, transparent 50%) 0 0 / 0.12in 0.12in,
+    var(--white);
+  color: var(--maroon-dark);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+[contenteditable="true"]:focus {
+  border-radius: 0.04in;
+  outline: 0.025in dashed var(--burnt-orange);
+  outline-offset: 0.03in;
+}
+
+@media print {
+  html,
+  body {
+    background: var(--white);
+  }
+
+  .screen-note {
+    display: none;
+  }
+
+  .print-sheet {
+    margin: 0;
+    box-shadow: none;
+  }
+
+  [contenteditable="true"]:focus {
+    outline: none;
+  }
+}

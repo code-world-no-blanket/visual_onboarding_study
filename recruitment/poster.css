@@ -1,0 +1,203 @@
+@page {
+  size: 11in 17in;
+  margin: 0;
+}
+
+.poster-sheet {
+  width: 11in;
+  height: 17in;
+}
+
+.poster-content {
+  padding: 0.46in 0.72in 2.18in;
+}
+
+.poster-sheet .kicker {
+  margin: 0 0 0.3in;
+  font-size: 0.14in;
+}
+
+.poster-hero {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  min-height: 6.15in;
+  gap: 0.48in;
+  align-items: stretch;
+}
+
+.poster-copy {
+  align-self: center;
+}
+
+.poster-copy .eyebrow {
+  margin-bottom: 0.2in;
+  color: var(--impact-orange);
+  font-size: 0.14in;
+}
+
+.poster-sheet h1 {
+  max-width: 6.2in;
+  margin-bottom: 0.3in;
+  font-size: 0.61in;
+  letter-spacing: -0.025em;
+  line-height: 1.01;
+}
+
+.poster-sheet .campaign-line {
+  max-width: 5.7in;
+  margin-bottom: 0;
+  font-size: 0.23in;
+  line-height: 1.38;
+}
+
+.hero-invitation {
+  display: grid;
+  gap: 0.08in;
+  max-width: 5.55in;
+  margin-top: 0.48in;
+  padding-left: 0.2in;
+}
+
+.hero-invitation strong {
+  color: var(--maroon-dark);
+  font-size: 0.18in;
+}
+
+.hero-invitation span {
+  color: var(--muted);
+  font-size: 0.14in;
+  line-height: 1.38;
+}
+
+.poster-sheet .code-visual {
+  min-height: 6.15in;
+  margin: -0.1in -0.72in 0 -0.02in;
+  border-radius: 0.08in 0 0 0.36in;
+}
+
+.poster-contribution {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 0.55in;
+  margin-top: 0.7in;
+  padding-top: 0.5in;
+  border-top: 0.045in solid var(--maroon);
+}
+
+.section-heading .eyebrow {
+  margin-bottom: 0.13in;
+  font-size: 0.11in;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: 0.37in;
+  line-height: 1.08;
+}
+
+.poster-list li {
+  display: grid;
+  grid-template-columns: 0.46in 1fr;
+  gap: 0.18in;
+  padding: 0.19in 0;
+}
+
+.poster-list .list-number {
+  color: var(--impact-orange);
+  font-family: var(--display-font);
+  font-size: 0.2in;
+  font-weight: 700;
+}
+
+.poster-list strong {
+  margin-bottom: 0.05in;
+  font-size: 0.16in;
+}
+
+.poster-list div > span {
+  font-size: 0.135in;
+  line-height: 1.38;
+}
+
+.poster-audience {
+  display: grid;
+  grid-template-columns: 1.32fr 0.68fr;
+  gap: 0.46in;
+  margin-top: 0.58in;
+  padding: 0.38in 0.42in;
+  background: var(--pale-maroon);
+}
+
+.poster-audience .eyebrow {
+  margin-bottom: 0.1in;
+  font-size: 0.11in;
+}
+
+.audience-copy {
+  margin: 0;
+  color: var(--maroon-dark);
+  font-size: 0.15in;
+  line-height: 1.4;
+}
+
+.poster-audience .tag-row {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  align-content: center;
+  justify-content: flex-start;
+  gap: 0.1in;
+}
+
+.poster-audience .tag {
+  padding: 0.08in 0.13in;
+  font-size: 0.09in;
+}
+
+.poster-footer {
+  display: grid;
+  grid-template-columns: 1fr 1.3in;
+  gap: 0.48in;
+  min-height: 2in;
+  padding: 0.35in 0.72in;
+  align-items: center;
+}
+
+.footer-kicker {
+  margin-bottom: 0.08in;
+  color: var(--burnt-orange);
+  font-size: 0.12in;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.poster-footer h2 {
+  margin: 0 0 0.08in;
+  font-size: 0.43in;
+  line-height: 1;
+}
+
+.poster-footer .action {
+  margin-bottom: 0.07in;
+  font-size: 0.13in;
+}
+
+.poster-footer .secondary {
+  margin-bottom: 0;
+  font-size: 0.105in;
+}
+
+.poster-footer .qr-placeholder {
+  width: 1.24in;
+  height: 1.24in;
+  padding: 0.16in;
+  font-size: 0.12in;
+}
+
+@media screen and (max-width: 1150px) {
+  .poster-sheet {
+    transform: scale(0.78);
+    transform-origin: top center;
+    margin-bottom: -3.25in;
+  }
+}
