@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A participatory design study exploring how AI and interactive visual interfaces could help software developers understand unfamiliar codebases.">
+  <meta name="description" content="A research study inviting software developers to share how they understand unfamiliar codebases through an online survey and participatory design workshops.">
   <title>Visual Onboarding Research Study</title>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -20,26 +20,44 @@
 
       <nav aria-label="Primary navigation">
         <a href="#about">About</a>
-        <a href="#why">Why join</a>
+        <a href="#why">Why participate</a>
         <a href="#eligibility">Who can join</a>
+        <a href="#survey">Survey</a>
         <a href="#workshops">Workshops</a>
         <a href="#faq">FAQ</a>
-        <a href="#" class="nav-cta" type="button" style="padding: 0.5rem 0.95rem;">Register</a>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
     <section class="hero" id="top">
+      <div class="shell partner-logos" aria-label="Research partners">
+        <a href="https://vt.edu" target="_blank" rel="noreferrer" aria-label="Virginia Tech">
+          <img src="assets/vt.png" alt="Virginia Tech">
+        </a>
+        <div aria-label="Code World">
+          <a href="https://code-world-no-blanket.github.io/" target="_blank" rel="noreferrer" aria-label="Code World">
+            <img class="code-world-logo" src="assets/code_world.png" alt="Code World">
+          </a>
+        </div>
+        <a href="https://gmu.edu" target="_blank" rel="noreferrer" aria-label="George Mason University">
+          <img src="assets/gmu.png" alt="George Mason University">
+        </a>
+        <div class="inspired-logo" aria-label="INSPIREDLab at George Mason University">
+          <a href="https://inspired.cs.gmu.edu/" target="_blank" rel="noreferrer" aria-label="INSPIREDLab">
+            <span>INSPIREDLab</span><span class="inspired-at">@</span><span class="inspired-gmu">GMU</span>
+          </a>
+        </div>
+      </div>
+
       <div class="shell hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow"><a href="https://vt.edu" target="_blank">Virginia Tech</a> + <a href="https://gmu.edu" target="_blank">George Mason University</a> research study</p>
           <h1>How should AI help developers understand unfamiliar code?</h1>
-          <p class="hero-lead">Share your workflow, compare approaches with other developers, and help shape future tools for code comprehension and technical onboarding.</p>
+          <p class="hero-lead">Take a 30-minute online survey or join two participatory design workshops to share your workflow and help shape future tools for code comprehension and technical onboarding.</p>
 
           <div class="hero-actions">
-            <a href="#" class="button button-primary" type="button" style="padding: 0.5rem 0.95rem;">Register</a>
-            <a class="button button-secondary" href="#workshops">See what participation involves</a>
+            <a href="#survey" class="button button-primary" style="padding: 0.5rem 0.95rem;">Survey details</a>
+            <a class="button button-secondary" href="#workshops">Workshop details</a>
           </div>
 
           <p class="reassurance">AI power user, occasional user, skeptic, or non-user? <strong>All perspectives are welcome.</strong></p>
@@ -65,10 +83,10 @@
       </div>
 
       <div class="shell fact-strip" aria-label="Study summary">
-        <div><strong>2</strong><span>workshops per participant</span></div>
-        <div><strong>~2 hours</strong><span>per workshop</span></div>
-        <div><strong>2 locations</strong><span>Blacksburg and Northern Virginia</span></div>
-        <div><strong>8-12</strong><span>participants at each location</span></div>
+        <div><strong>~30 minutes</strong><span>for the online survey</span></div>
+        <div><strong>Voluntary</strong><span>skip any survey question</span></div>
+        <div><strong>2 workshops</strong><span>about two hours each</span></div>
+        <div><strong>All perspectives</strong><span>no AI expertise required</span></div>
       </div>
     </section>
 
@@ -82,7 +100,7 @@
         <div class="overview-copy">
           <p>Software developers rarely begin from scratch. Before contributing a feature or fixing a bug, they must build a useful mental model of an existing system—its structure, behavior, and design rationale.</p>
           <p>Current AI tools can answer questions and generate explanations, but important questions remain: Which representations actually help developers? What interactions should be available? What evidence and controls are needed to assess reliability?</p>
-          <p>This project uses participatory design to explore those questions with developers rather than designing a solution around assumptions about their needs.</p>
+          <p>This project combines an online survey with participatory design workshops so developers can describe current practice, identify challenges, and influence future tools rather than having a solution designed around assumptions about their needs.</p>
         </div>
       </div>
 
@@ -116,14 +134,14 @@
         <div class="benefit-grid">
           <article class="benefit-card blue-card">
             <span class="card-number">01</span>
-            <h3>Have your say</h3>
-            <p>Bring the questions, workarounds, frustrations, and trust concerns that matter in your real development workflow.</p>
+            <h3>Share your practice</h3>
+            <p>Describe the resources, strategies, workarounds, and challenges that matter when you learn an unfamiliar codebase.</p>
           </article>
 
           <article class="benefit-card orange-card">
             <span class="card-number">02</span>
-            <h3>Compare approaches</h3>
-            <p>Exchange perspectives on how other developers use—or choose not to use—AI while learning an unfamiliar system.</p>
+            <h3>Tell us where AI fits</h3>
+            <p>Share how you use—or choose not to use—AI, including the trust questions and limitations you encounter.</p>
           </article>
 
           <article class="benefit-card dark-card">
@@ -139,8 +157,8 @@
       <div class="shell split-layout">
         <div>
           <p class="eyebrow">Who we want to hear from</p>
-          <h2>Developers with recent onboarding experience</h2>
-          <p class="section-intro">You may be eligible if you are a professional software developer who can attend in Blacksburg or Northern Virginia and you have recently:</p>
+          <h2>Developers with codebase experience</h2>
+          <p class="section-intro">We want to hear from software developers who have recently:</p>
 
           <ul class="check-list">
             <li>worked in a codebase that was unfamiliar to you;</li>
@@ -157,7 +175,34 @@
             <span>Skeptic</span>
             <span>Non-user</span>
           </div>
-          <p>You do not need to use AI tools or consider yourself an AI expert. Different practices and viewpoints make the study stronger.</p>
+          <p>You do not need to use AI tools or consider yourself an AI expert. The survey is online; workshop participants must be able to attend in Blacksburg or Northern Virginia.</p>
+          <p>You do not need to use AI tools or consider yourself an AI expert. The survey is online; workshop participants must be able to attend in Blacksburg, VA or Fairfax, VA.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="survey">
+      <div class="shell split-layout">
+        <div>
+          <p class="eyebrow">Online survey</p>
+          <h2>Tell us how you understand unfamiliar code</h2>
+          <p class="section-intro">The survey asks about your experience with large, unfamiliar codebases and the role AI does—or does not—play in your program-comprehension workflow.</p>
+
+          <ul class="check-list">
+            <li>the resources and strategies you use to understand unfamiliar systems;</li>
+            <li>how you use—or choose not to use—AI tools for program comprehension;</li>
+            <li>challenges associated with AI-assisted program comprehension; and</li>
+            <li>opportunities you see for better AI support.</li>
+          </ul>
+        </div>
+
+        <aside class="interest-card survey-card" aria-label="Online survey details">
+          <p><strong>Format</strong><span>Online survey</span></p>
+          <p><strong>Time</strong><span>Approximately 30 minutes</span></p>
+          <p><strong>Participation</strong><span>Voluntary; skip any question or stop at any time</span></p>
+          <p><strong>AI experience</strong><span>Not required</span></p>
+          <p><strong>Confidentiality</strong><span>Do not name employers, clients, products, or repositories, and do not paste proprietary code or identifying information</span></p>
+          <a href="https://virginiatech.qualtrics.com/jfe/form/SV_dmNUuHkCCJ5YFYG?utm_source=website" class="button button-primary button-wide survey-link-placeholder" aria-label="Survey link"  target="_blank">Take the survey</a>
         </aside>
       </div>
     </section>
@@ -168,6 +213,9 @@
           <p class="eyebrow">What participation involves</p>
           <h2>Two workshops at the same location</h2>
           <p>Participants attend both sessions at their chosen location. Each workshop lasts approximately two hours and uses individual reflection, small-group discussion, and whole-room sharing so every participant has space to contribute.</p>
+          <div class="workshop-registration-cta">
+            <a href="https://virginiatech.qualtrics.com/jfe/form/SV_07AAQU71cQEvXhk?utm_source=website" class="button button-primary workshop-registration-link" aria-label="Workshop registration" target="_blank">Register for the Workshops</a>
+          </div>
         </div>
 
         <div class="workshop-grid">
@@ -202,10 +250,11 @@
             <p>You attend only the two workshops at your location.</p>
           </div>
           <ol class="sequence" aria-label="Order of workshops across locations">
-            <li><span>1</span><strong>Workshop 1</strong><small>Blacksburg</small></li>
-            <li><span>2</span><strong>Workshop 1</strong><small>Northern Virginia</small></li>
-            <li><span>3</span><strong>Workshop 2</strong><small>Blacksburg</small></li>
-            <li><span>4</span><strong>Workshop 2</strong><small>Northern Virginia</small></li>
+            <li><span>1</span><strong>Workshop 1</strong><small>Fairfax, VA</small></li>
+            <li><span>2</span><strong>Workshop 1</strong><small>Blacksburg, VA</small></li>
+            <li><span style="background: var(--orange);">3</span><strong style="color: var(--orange);">Workshop 2</strong><small>Fairfax, VA</small></li>
+            <li><span style="background: var(--orange);">4</span><strong style="color: var(--orange);">Workshop 2</strong><small>Blacksburg, VA</small></li>
+            
           </ol>
         </div>
       </div>
@@ -248,7 +297,7 @@
         <div class="faq-heading">
           <p class="eyebrow">Frequently asked questions</p>
           <h2>Before you decide</h2>
-          <p>These answers reflect the current workshop plan. Final dates, venue details, compensation, and study contact information will be added before recruitment begins.</p>
+          <p>These answers cover the current survey and workshop plans. Final workshop dates, venue details, compensation, and links will be added before recruitment begins.</p>
         </div>
 
         <div class="faq-list">
@@ -258,7 +307,11 @@
           </details>
           <details>
             <summary>How much time does participation require?</summary>
-            <p>Participants attend two in-person workshops at the same location. Each workshop lasts approximately two hours.</p>
+            <p>The online survey takes approximately 30 minutes. Workshop participants attend two in-person sessions at the same location, with each workshop lasting approximately two hours.</p>
+          </details>
+          <details>
+            <summary>What will the survey ask about?</summary>
+            <p>The survey asks about your experience with unfamiliar codebases, the resources and strategies you use, how you use—or choose not to use—AI, challenges with AI-assisted program comprehension, and opportunities for better support.</p>
           </details>
           <details>
             <summary>Will I need to share code from my workplace?</summary>
@@ -274,7 +327,7 @@
           </details>
           <details>
             <summary>Any other way I can help?</summary>
-            <p>Yes, please share this opportunity with developers who might suit the study. You could circulate the flyer and poster or simply pass along the website link.</p>
+            <p>Yes, please share this opportunity with developers who might suit the study. You could circulate the <a href="assets/survey_flyer.pdf" target="_blank">flyer</a> or simply pass along the website link.</p>
           </details>
         </div>
       </div>
@@ -283,17 +336,19 @@
     <section class="interest-section" id="interest">
       <div class="shell interest-grid">
         <div>
-          <p class="eyebrow">Add your perspective</p>
-          <h2>Help shape better ways to understand unfamiliar code</h2>
-          <p>Interested in joining the study or receiving final scheduling information? Add the confirmed screening link and research contact below before publishing.</p>
+          <p class="eyebrow">Choose how to participate</p>
+          <h2>Share your experience with unfamiliar code</h2>
+          <p>Complete the online survey or learn more about the in-person workshops. Add the approved links and final workshop scheduling information before publishing.</p>
         </div>
 
         <div class="interest-card">
-          <p><strong>Locations</strong><span>Blacksburg and Northern Virginia</span></p>
+          <p><strong>Survey</strong><span><a href="https://virginiatech.qualtrics.com/jfe/form/SV_dmNUuHkCCJ5YFYG?utm_source=website" target="_blank">Online</a><br />Approximately 30 minutes</span></p>
+          <p><strong>Workshops</strong><span>Two in-person sessions<br />About two hours each</span></p>
+          <p><strong>Locations</strong><span>Blacksburg, VA and Fairfax, VA</span></p>
           <p><strong>Dates</strong><span class="placeholder">TBD<!--TODO--></span></p>
           <p><strong>Compensation</strong><span class="placeholder">TBD<!--TODO--></span></p>
           <p><strong>Contact</strong><span class="placeholder"> onboarding_study@vt.edu</span></p>
-          <a href="#" class="button button-primary button-wide" type="button" data-open-registration>Register</a>
+          <a href="#survey" class="button button-primary button-wide">View survey details</a>
         </div>
       </div>
     </section>
@@ -303,7 +358,7 @@
     <div class="shell footer-grid">
       <div>
         <strong>Visual Onboarding Research Study</strong>
-        <p>Exploring developer-centered approaches to AI-assisted program comprehension.</p>
+        <p>Surveying current practice and co-designing developer-centered approaches to AI-assisted program comprehension.</p>
       </div>
       <p><a href="https://vt.edu" target="_blank">Virginia Tech</a> + <a href="https://gmu.edu" target="_blank">George Mason University</a></p>
     </div>

@@ -87,7 +87,23 @@ h3 {
   color: var(--maroon-dark);
   font-family: var(--display-font);
 }
+.logos {
+  display: flex;
+  align-items: center;      /* vertically centered */
+  justify-content: flex-start; /* aligned to the left */
+  /*gap: 20px;                /* space between logos */*/
+}
+.logo.header {
+  width: 25%;
+  /*max-width: 120px;*/
+  height: auto;
+  object-fit: contain;
+}
 
+.logo{
+  /*max-width: 10em;*/
+  left: right;
+}
 .kicker,
 .eyebrow,
 .micro-label {
@@ -117,6 +133,22 @@ h3 {
     linear-gradient(rgb(255 255 255 / 7%) 1px, transparent 1px),
     linear-gradient(90deg, rgb(255 255 255 / 7%) 1px, transparent 1px);
   background-size: 0.34in 0.34in;
+}
+.inspire-logo{
+  margin-left: 1em;
+  font-size: larger;
+  min-width: fit-content;
+}
+.inspire-logo > span.lab-name{
+  color: hsla(296, 83%, 25%, 1.0);
+  font-weight: 700;
+}
+.inspire-logo > span.at{
+
+}
+.inspire-logo > span.gmu{
+  --tw-text-opacity: 1;
+  color: rgba(22, 101, 52, 1.0);
 }
 
 .code-visual svg {
@@ -177,16 +209,13 @@ h3 {
 .tag {
   display: inline-block;
   border-radius: 999px;
-  background: var(--pale-maroon);
-  color: var(--maroon);
-  font-weight: 700;
-  text-transform: uppercase;
-}
-
-.tag:nth-child(even) {
   background: var(--pale-orange);
   color: var(--impact-orange);
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: center;
 }
+
 
 .sheet-footer {
   position: absolute;
@@ -226,11 +255,6 @@ h3 {
   text-transform: uppercase;
 }
 
-[contenteditable="true"]:focus {
-  border-radius: 0.04in;
-  outline: 0.025in dashed var(--burnt-orange);
-  outline-offset: 0.03in;
-}
 
 @media print {
   html,
@@ -247,7 +271,5 @@ h3 {
     box-shadow: none;
   }
 
-  [contenteditable="true"]:focus {
-    outline: none;
-  }
+
 }

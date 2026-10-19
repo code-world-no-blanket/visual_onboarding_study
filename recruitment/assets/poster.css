@@ -9,7 +9,7 @@
 }
 
 .poster-content {
-  padding: 0.46in 0.72in 2.18in;
+  padding: 0.2in 0.72in 2.18in;
 }
 
 .poster-sheet .kicker {
@@ -32,13 +32,13 @@
 .poster-copy .eyebrow {
   margin-bottom: 0.2in;
   color: var(--impact-orange);
-  font-size: 0.14in;
+  font-size: 0.24in;
 }
 
 .poster-sheet h1 {
   max-width: 6.2in;
   margin-bottom: 0.3in;
-  font-size: 0.61in;
+  font-size: 0.7in;
   letter-spacing: -0.025em;
   line-height: 1.01;
 }
@@ -60,12 +60,12 @@
 
 .hero-invitation strong {
   color: var(--maroon-dark);
-  font-size: 0.18in;
+  font-size: 0.2in;
 }
 
 .hero-invitation span {
   color: var(--muted);
-  font-size: 0.14in;
+  font-size: 0.16in;
   line-height: 1.38;
 }
 
@@ -79,22 +79,37 @@
   display: grid;
   grid-template-columns: 0.85fr 1.15fr;
   gap: 0.55in;
-  margin-top: 0.7in;
+  margin-top: 0.5in;
   padding-top: 0.5in;
   border-top: 0.045in solid var(--maroon);
 }
 
 .section-heading .eyebrow {
   margin-bottom: 0.13in;
-  font-size: 0.11in;
+  font-size: 0.14in;
 }
 
 .section-heading h2 {
   margin: 0;
-  font-size: 0.37in;
+  font-size: 0.45in;
   line-height: 1.08;
 }
-
+.section-heading .comprehension {
+  display: grid;
+  gap: 0.4em;
+  margin-top: 1em;
+  grid-template-columns: 1.3in 1fr;
+  align-items: center;
+}
+.section-heading .comprehension > img {
+  max-width: 1.3in;
+  padding: 0.05em 0.72em;
+  align-items: left;
+}
+.section-heading > span {
+  margin: 0;
+  padding-top:0;
+}
 .poster-list li {
   display: grid;
   grid-template-columns: 0.46in 1fr;
@@ -105,17 +120,17 @@
 .poster-list .list-number {
   color: var(--impact-orange);
   font-family: var(--display-font);
-  font-size: 0.2in;
+  font-size: 0.4in;
   font-weight: 700;
 }
 
 .poster-list strong {
   margin-bottom: 0.05in;
-  font-size: 0.16in;
+  font-size: 0.2in;
 }
 
 .poster-list div > span {
-  font-size: 0.135in;
+  font-size: 0.15in;
   line-height: 1.38;
 }
 
@@ -123,20 +138,20 @@
   display: grid;
   grid-template-columns: 1.32fr 0.68fr;
   gap: 0.46in;
-  margin-top: 0.58in;
+  margin-top: 0.25in;
   padding: 0.38in 0.42in;
   background: var(--pale-maroon);
 }
 
 .poster-audience .eyebrow {
   margin-bottom: 0.1in;
-  font-size: 0.11in;
+  font-size: 0.2in;
 }
 
 .audience-copy {
   margin: 0;
   color: var(--maroon-dark);
-  font-size: 0.15in;
+  font-size: 0.17in;
   line-height: 1.4;
 }
 
@@ -150,7 +165,7 @@
 
 .poster-audience .tag {
   padding: 0.08in 0.13in;
-  font-size: 0.09in;
+  font-size: 0.12in;
 }
 
 .poster-footer {
@@ -158,14 +173,14 @@
   grid-template-columns: 1fr 1.3in;
   gap: 0.48in;
   min-height: 2in;
-  padding: 0.35in 0.72in;
+  padding: 0.05in 0.72in;
   align-items: center;
 }
 
 .footer-kicker {
   margin-bottom: 0.08in;
   color: var(--burnt-orange);
-  font-size: 0.12in;
+  font-size: 0.16in;
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -173,27 +188,31 @@
 
 .poster-footer h2 {
   margin: 0 0 0.08in;
-  font-size: 0.43in;
+  font-size: 0.45in;
   line-height: 1;
 }
 
 .poster-footer .action {
   margin-bottom: 0.07in;
-  font-size: 0.13in;
+  font-size: 0.15in;
 }
 
 .poster-footer .secondary {
   margin-bottom: 0;
-  font-size: 0.105in;
+  font-size: 0.13in;
 }
 
-.poster-footer .qr-placeholder {
-  width: 1.24in;
-  height: 1.24in;
-  padding: 0.16in;
+.poster-footer .qr {
+  width: 1.6in;
+  height: 1.6in;
   font-size: 0.12in;
 }
 
+.qr > img {
+  width: 1.6in;
+  height: 1.6in;
+  font-size: 0.12in;
+}
 @media screen and (max-width: 1150px) {
   .poster-sheet {
     transform: scale(0.78);

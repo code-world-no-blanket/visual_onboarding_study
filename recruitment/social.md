@@ -15,7 +15,6 @@ You do not need to be an AI expert. Developers who rarely or never use AI tools 
 
 📍 [Location]  
 🗓️ Two in-person sessions, approximately two hours each  
-💰 [Compensation]  
 🔗 [Recruitment URL]
 
 No proprietary code is required, and this is not a test of your programming ability.
