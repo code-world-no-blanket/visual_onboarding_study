@@ -464,7 +464,61 @@
   max-width: 48rem;
   color: var(--muted);
 }
+.workshop-survey {
+  padding: clamp(4.5rem, 9vw, 7rem) 0;
+  background: var(--pale-orange);
+}
 
+.workshop-survey-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(18rem, 0.55fr);
+  gap: clamp(3rem, 8vw, 7rem);
+  align-items: center;
+}
+
+.workshop-survey-grid > div > p:last-child {
+  max-width: 48rem;
+  color: var(--muted);
+  font-size: 1.08rem;
+}
+
+.workshop-survey-card {
+  padding: clamp(2rem, 5vw, 3rem);
+  border-radius: var(--radius);
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.workshop-survey-card > span {
+  display: block;
+  margin-bottom: 0.6rem;
+  color: var(--orange);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.workshop-survey-card > strong {
+  display: block;
+  margin-bottom: 1rem;
+  color: var(--ink);
+  font-family: var(--display-font);
+  font-size: 1.7rem;
+  line-height: 1.15;
+}
+
+.workshop-survey-card > p {
+  margin-bottom: 1rem;
+  color: var(--muted);
+}
+
+.workshop-survey-card > small {
+  display: block;
+  margin-top: 0.75rem;
+  color: var(--muted);
+  text-align: center;
+}
 @media (max-width: 940px) {
   .guide-logo-row {
     grid-template-columns: repeat(2, 1fr);
@@ -472,13 +526,18 @@
 
   .guide-hero-grid,
   .agenda-layout,
-  .checklist-layout {
+  .checklist-layout,
+  .workshop-survey-grid {
     grid-template-columns: 1fr;
   }
 
   .guide-summary {
     max-width: 36rem;
   }
+  .workshop-survey-card {
+    max-width: 36rem;
+  }
+
 
   .guide-step-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -550,6 +609,7 @@
 
   .guide-hero,
   .guide-close,
+  .workshop-survey,
   .projects-section {
     background: var(--white);
   }
@@ -557,7 +617,8 @@
   .guide-summary,
   .project-card,
   .guide-step-grid li,
-  .finish-card {
+  .finish-card,
+  .workshop-survey-card {
     break-inside: avoid;
     box-shadow: none;
   }
