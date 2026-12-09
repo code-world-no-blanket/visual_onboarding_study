@@ -320,6 +320,43 @@
   color: var(--muted);
 }
 
+.issue-status-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.issue-status-tags > strong {
+  margin-right: 0.25rem;
+}
+
+.issue-status-tags > span {
+  display: inline-flex;
+}
+
+.issue-status-tags > span a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2rem;
+  padding: 0.35rem 0.72rem;
+  border: 1px solid rgba(232, 119, 34, 0.28);
+  border-radius: 999px;
+  background: var(--pale-orange);
+  color: var(--orange);
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.issue-status-tags > span a:hover,
+.issue-status-tags > span a:focus-visible {
+  border-color: var(--burnt-orange);
+  background: var(--burnt-orange);
+  color: var(--ink);
+}
+
 .repository-link {
   display: flex;
   align-items: center;
